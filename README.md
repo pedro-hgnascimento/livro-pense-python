@@ -14,3 +14,6 @@ Repositório criado para registrar minha jornada de aprendizado de Python atrav�
 - [ ] Capítulo 4: Estudo de caso: projeto de interface (Exercícios em Andamento)
 - [x] Capítulo 5: Condicionais e recursividade (Pendente 2 exercícios - Turtle)
 - [x] Capítulo 6: Funções com resultado
+- [x] Capítulo 7 - Iterações (Exercício 7.3 sobre pi é muito bom!)
+- [x] Capítulo 8 - Strings
+- [ ] Capítulo 9 - Estudo de caso: jogo de palavras
