@@ -16,4 +16,4 @@ Repositório criado para registrar minha jornada de aprendizado de Python atrav�
 - [x] Capítulo 6: Funções com resultado
 - [x] Capítulo 7 - Iterações (Exercício 7.3 sobre pi é muito bom!)
 - [x] Capítulo 8 - Strings
-- [ ] Capítulo 9 - Estudo de caso: jogo de palavras
+- [ ] Capítulo 9 - Estudo de caso: jogo de palavras (Exercícios em Andamento)
